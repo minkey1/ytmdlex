@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "YT Music Download Hook",
+  "version": "1.1",
+  "description": "Replaces YouTube Music's Download menu item with a local yt-dlp download.",
+  "host_permissions": ["http://127.0.0.1:9595/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
