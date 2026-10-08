@@ -125,6 +125,8 @@ const CARD_SELECTOR = [
   "ytd-video-renderer",
   "ytd-grid-video-renderer",
   "ytd-playlist-panel-video-renderer",
+  "ytd-rich-grid-media", // older-style home cards
+  "ytd-rich-item-renderer", // home grid wrapper (fallback)
 ].join(",");
 
 let ytPending = { fromCard: false, url: null };
